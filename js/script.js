@@ -1,10 +1,4 @@
-const addNumbers = (first, second) => {
-  return first + second;
-}
-
-if (typeof module !== 'undefined') {
-  module.exports = {
-    addNumbers
-  }
-}
+document.querySelector("#btn").addEventListener('click', () =>{
+  document.querySelector('#name').style.color = 'red';
+});
 
